@@ -1,0 +1,129 @@
+/* * Best CSS for a Festive Varas Background
+         * Uses a bright, celebratory gradient (saffron/red/gold) for a welcoming look.
+         */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #fff;
+            
+            /* Gradient Background: Vibrant Saffron/Orange/Gold */
+            background: linear-gradient(160deg, #ff4500 0%, #ffa500 50%, #ff8c00 100%);
+            
+            /* Subtle Pattern for Texture */
+            background-image: repeating-linear-gradient(
+                45deg,
+                rgba(255, 255, 255, 0.05),
+                rgba(255, 255, 255, 0.05) 5px,
+                transparent 5px,
+                transparent 10px
+            );
+            background-size: 100% 100%;
+        }
+
+        /* Base Styles (Mobile-First Approach) */
+        .container {
+            background-color: rgba(255, 255, 255, 0.95); /* Slightly transparent white for contrast */
+            padding: 30px 20px; 
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2), 0 0 15px #ffd700; /* Shadow with gold highlight */
+            text-align: center;
+            max-width: 500px;
+            width: 90%; 
+            color: #333; /* Dark text on light background */
+        }
+
+        h1 {
+            font-size: 2em; /* Mobile font size */
+            color: #d8500c; /* Deep Saffron/Orange */
+            text-shadow: 1px 1px 2px #fff;
+            margin-bottom: 0.2em;
+        }
+
+        h2 {
+            font-size: 1.5em; /* Mobile font size */
+            color: #007bff; /* Blue for contrast */
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .greeting-icon {
+            font-size: 3.5em; /* Large icon for impact */
+            display: block;
+            margin-bottom: 15px;
+            animation: bounceIcon 1s infinite alternate;
+        }
+
+        @keyframes bounceIcon {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-5px); }
+        }
+
+        .message {
+            font-size: 1.1em; 
+            line-height: 1.6;
+            margin-bottom: 25px;
+            color: #555;
+            padding: 10px;
+            border-left: 5px solid #ffd700; /* Gold accent */
+            text-align: justify;
+        }
+
+        button {
+            background-color: #007bff; /* Blue button */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            border-radius: 50px; /* Pill shape */
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.1s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        button:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+        }
+        
+        button:active {
+            transform: translateY(1px); /* Good tap feedback */
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 0.8em;
+            color: #888;
+        }
+        
+        /* === DESKTOP/TABLET OVERRIDES (Min-width 600px) === */
+        @media (min-width: 600px) {
+            .container {
+                padding: 50px 40px; /* Restore larger padding */
+            }
+
+            h1 {
+                font-size: 3em; /* Larger font size */
+            }
+
+            h2 {
+                font-size: 2em; /* Larger font size */
+            }
+
+            .message {
+                font-size: 1.2em; /* Larger font size */
+            }
+
+            .greeting-icon {
+                font-size: 5em; /* Larger icon */
+            }
+            
+            button {
+                padding: 12px 30px;
+                font-size: 1.1em;
+            }
+        }
